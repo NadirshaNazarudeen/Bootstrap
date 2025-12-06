@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery</title>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .carousel-item img {
+            height: 900px;
+
+        }
+
+        .carousel {
+            width: 100%;
+        }
+
+        body {
+            background-color: white;
+            font-family: Arial;
+        }
+
+        .food-card {
+            border: 1px solid #f2f2f2;
+            border-radius: 10px;
+            padding: 15px;
+            transition: 0.3s;
+        }
+
+        .food-card:hover {
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transform: scale(1.03);
+        }
+
+        .btn-orange {
+            background-color: orange;
+            color: white;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .btn-orange:hover {
+            background-color: #e69500;
+        }
+
+        .video-container {
+            
+            padding: 5px;
+            background: white;
+            border-radius: 20px;
+        }
+    </style>
+
+    </style>
+</head>
+
+<body>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg" style="background-color: orange;">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold text-white" href="#" style="font-size: 22px;">
+                FoodPoint
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="#">Home</a>
+                    </li>
+
+                    <!-- Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white fw-bold" href="#" id="navbarDropdown"
+                            role="button" data-bs-toggle="dropdown">
+                            Items
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Fruits</a></li>
+                            <li><a class="dropdown-item" href="#">Vegetables</a></li>
+                            <li><a class="dropdown-item" href="#">Meats</a></li>
+                            <li><a class="dropdown-item" href="#">Dairy Products</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item ms-3">
+                        <button class="btn btn-light fw-bold px-3">Cart (5)</button>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- BOOTSTRAP JS REQUIRED -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+
+
+
+    <!-- ================= CAROUSEL ================= -->
+    <div class="container-fluid">
+        <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="10000">
+                    <img src="./project 1.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5 class="text-danger">First slide label</h5>
+                        <p>Some representative placeholder content for the first slide.</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="2000">
+                    <img src="./project 2.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Second slide label</h5>
+                        <p>Some representative placeholder content for the second slide.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./project 3.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Third slide label</h5>
+                        <p>Some representative placeholder content for the third slide.</p>
+                    </div>
+                </div>
+                 <div class="carousel-item">
+                    <img src="./project 4.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Third slide label</h5>
+                        <p>Some representative placeholder content for the third slide.</p>
+                    </div>
+                </div>
+                 <div class="carousel-item">
+                    <img src="./project 5.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Third slide label</h5>
+                        <p>Some representative placeholder content for the third slide.</p>
+                    </div>
+                </div>
+                 <div class="carousel-item">
+                    <img src="./project 6.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Third slide label</h5>
+                        <p>Some representative placeholder content for the third slide.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ================= FOOD GRID ================= -->
+    <div class="container my-5">
+        <h2 class="text-center mb-4" style="color: orange;">Popular Foods</h2>
+
+        <div class="row g-4">
+
+            <!-- ==== Food Box  ==== -->
+            <div class="col-md-4 col-sm-6">
+                <div class="food-card">
+                    <img src="./main 1.jpg" class="w-100 mb-3" alt="">
+                    <h5>Chicken Shawarma</h5>
+                    <p>A delicious Arabian roll with juicy chicken and sauces.</p>
+                    <h6>Price: 2.500 BD</h6>
+                    <button class="btn btn-orange w-100 mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="food-card">
+                    <img src="./project 1.png" class="w-100 mb-3" alt="">
+                    <h5>Cheese Pizza</h5>
+                    <p>Hot and cheesy pizza loaded with mozzarella.</p>
+                    <h6>Price: 3.800 BD</h6>
+                    <button class="btn btn-orange w-100 mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="food-card">
+                    <img src="./project 4.png" class="w-100 mb-3" alt="">
+                    <h5>Chicken Biryani</h5>
+                    <p>Spicy and aromatic rice with tender chicken pieces.</p>
+                    <h6>Price: 2.900 BD</h6>
+                    <button class="btn btn-orange w-100 mt-2">Add to Cart</button>
+                </div>
+            </div>
+             <div class="col-md-4 col-sm-6">
+                <div class="food-card">
+                    <img src="./main 1.jpg" class="w-100 mb-3" alt="">
+                    <h5>Chicken Shawarma</h5>
+                    <p>A delicious Arabian roll with juicy chicken and sauces.</p>
+                    <h6>Price: 2.500 BD</h6>
+                    <button class="btn btn-orange w-100 mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="food-card">
+                    <img src="./project 1.png" class="w-100 mb-3" alt="">
+                    <h5>Cheese Pizza</h5>
+                    <p>Hot and cheesy pizza loaded with mozzarella.</p>
+                    <h6>Price: 3.800 BD</h6>
+                    <button class="btn btn-orange w-100 mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="food-card">
+                    <img src="./project 4.png" class="w-100 mb-3" alt="">
+                    <h5>Chicken Biryani</h5>
+                    <p>Spicy and aromatic rice with tender chicken pieces.</p>
+                    <h6>Price: 2.900 BD</h6>
+                    <button class="btn btn-orange w-100 mt-2">Add to Cart</button>
+                </div>
+            </div>
+             <div class="col-md-4 col-sm-6">
+                <div class="food-card">
+                    <img src="./main 1.jpg" class="w-100 mb-3" alt="">
+                    <h5>Chicken Shawarma</h5>
+                    <p>A delicious Arabian roll with juicy chicken and sauces.</p>
+                    <h6>Price: 2.500 BD</h6>
+                    <button class="btn btn-orange w-100 mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="food-card">
+                    <img src="./project 1.png" class="w-100 mb-3" alt="">
+                    <h5>Cheese Pizza</h5>
+                    <p>Hot and cheesy pizza loaded with mozzarella.</p>
+                    <h6>Price: 3.800 BD</h6>
+                    <button class="btn btn-orange w-100 mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="food-card">
+                    <img src="./project 4.png" class="w-100 mb-3" alt="">
+                    <h5>Chicken Biryani</h5>
+                    <p>Spicy and aromatic rice with tender chicken pieces.</p>
+                    <h6>Price: 2.900 BD</h6>
+                    <button class="btn btn-orange w-100 mt-2">Add to Cart</button>
+                </div>
+            </div>
+>
+
+        </div>
+    </div>
+
+    <!-- ================= VIDEO SECTION ================= -->
+    <!-- ============== VIDEO SECTION ============== -->
+    <section class="py-5" style="background-color: #fff;">
+        <div class="container">
+
+            <h2 class="text-center fw-bold mb-4" style="color: orange;">Our Food Preparation</h2>
+
+            <div class="video-container shadow rounded overflow-hidden">
+                <video autoplay muted loop playsinline style="width: 100%; border-radius: 15px;">
+                    <source
+                        src="./Grocery Shop Order and Delivery Explainer Animated Video - Tauhid Hasan (720p, h264).mp4"
+                        type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <p class="mt-3 text-center" style="font-size: 18px; color: #444;">
+                Fresh, hygienic and delicious food prepared by professionals.
+            </p>
+
+        </div>
+    </section>
+
+
+
+    <!-- ================= COMPANY DESCRIPTION ================= -->
+    <!-- ============ ABOUT US SECTION ============ -->
+    <section id="about" class="py-5" style="background-color: #fff;">
+        <div class="container">
+
+            <h2 class="text-center fw-bold mb-4" style="color: orange;">About Us</h2>
+
+            <div class="row align-items-center">
+
+                <!-- Image -->
+                <div class="col-md-6 mb-3">
+                    <img src="https://img.freepik.com/free-vector/flat-design-food-delivery-landing-page_23-2148980992.jpg"
+                        class="img-fluid rounded shadow">
+                </div>
+
+                <!-- Content -->
+                <div class="col-md-6">
+                    <h4 class="fw-bold" style="color: #ff8c00;">Fresh Food Delivered to You</h4>
+                    <p style="font-size: 17px; line-height: 28px;">
+                        We bring you the tastiest and freshest food right to your doorstep.
+                        Our mission is simple: fast delivery, hygienic preparation, and
+                        top-quality meals at affordable prices.
+                    </p>
+
+                    <p style="font-size: 17px; line-height: 28px;">
+                        From traditional meals to modern fast food, we serve a wide range
+                        of dishes prepared with love by experienced chefs.
+                    </p>
+
+                    <button class="btn px-4 py-2 mt-2"
+                        style="background-color: orange; color: white; border-radius: 30px;">
+                        Learn More
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= CONTACT US ================= -->
+    <!-- ============ CONTACT US SECTION ============ -->
+    <section id="contact" class="py-5" style="background-color: #fff;">
+        <div class="container">
+
+            <h2 class="text-center fw-bold mb-4" style="color: orange;">Contact Us</h2>
+
+            <div class="row">
+
+                <!-- Left Contact Info -->
+                <div class="col-md-5 mb-4">
+
+                    <div class="p-4 shadow rounded" style="background-color: #fff;">
+                        <h5 class="fw-bold" style="color: #ff8c00;">Get in Touch</h5>
+
+                        <p class="mt-3"><strong>📍 Address:</strong> Manama, Bahrain</p>
+                        <p><strong>📞 Phone:</strong> +973 1234 5678</p>
+                        <p><strong>📧 Email:</strong> support@foodpoint.com</p>
+
+                        <p class="mt-3">
+                            We are available 7 days a week.
+                            Contact us for orders, support or partnership.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Message Form -->
+                <div class="col-md-7">
+
+                    <form class="shadow p-4 rounded" style="background-color: white;">
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Your Name</label>
+                            <input type="text" class="form-control">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Your Email</label>
+                            <input type="email" class="form-control">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Message</label>
+                            <textarea class="form-control" rows="4"></textarea>
+                        </div>
+
+                        <button class="btn px-4 py-2"
+                            style="background-color: orange; color: white; border-radius: 30px;">
+                            Send Message
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

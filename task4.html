@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .movie-card {
+            padding: 10px;
+            height: 400px;
+            /* fixed box height */
+        }
+
+        .movie-img-box {
+            width: 100%;
+            height: 180px;
+            /* image box height */
+            overflow: hidden;
+            border-radius: 5px;
+        }
+
+        .movie-img {
+            width: 50%;
+            height: 100%;
+            object-fit: cover;
+            /* fits perfectly */
+
+        }
+
+        .add-movie-btn {
+            background: linear-gradient(135deg, #ff512f, #dd2476);
+            border: none;
+            padding: 10px 22px;
+            color: white;
+            border-radius: 30px;
+            font-weight: 600;
+            box-shadow: 0 4px 10px rgba(221, 36, 118, 0.4);
+            transition: 0.3s ease-in-out;
+        }
+
+        .add-movie-btn:hover {
+            background: linear-gradient(135deg, #dd2476, #ff512f);
+            transform: scale(1.07);
+            box-shadow: 0 6px 15px rgba(221, 36, 118, 0.55);
+            cursor: pointer;
+        }
+
+        .store-title {
+            font-size: 32px;
+            font-weight: 900;
+            background: linear-gradient(135deg, #ff512f, #dd2476);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .store-title:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand store-title" href="#">Online Movie Store</a>
+
+            <button class="add-movie-btn">Add a Movie</button>
+
+        </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row mt-5">
+
+            <!-- CARD 1 -->
+            <div class="col-3 border border-4 me-3 movie-card mt-5">
+                <div class="movie-img-box">
+                    <img src="./first card.jpeg" class="movie-img ms-5" alt="Movie Image">
+                </div>
+                <h5 class="mt-2">Home (2021)</h5>
+                <p>A heartwarming family drama about a father trying to reunite his family during difficult times. A
+                    touching story about love, care, and family bonds.</p>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="col-3 border border-4 me-3 movie-card mt-5">
+                <div class="movie-img-box">
+                    <img src="./second card.jpeg" class="movie-img ms-5" alt="Movie Image">
+                </div>
+                <h5 class="mt-2">Padayottam (1982)</h5>
+                <p>A classic Malayalam adventure comedy about a zamindar’s journey to retrieve his lost treasure. Filled
+                    with humor, drama, and thrilling moments.</p>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="col-3 border border-4 me-3 movie-card mt-5">
+                <div class="movie-img-box">
+                    <img src="./3rd card.jpg" class="movie-img ms-5" alt="Movie Image">
+                </div>
+                <h5 class="mt-2">Malayali From India (2012)</h5>
+                <p>A comedy-drama following the adventures of a Malayali abroad, dealing with culture shock, love, and
+                    hilarious situations. A light-hearted entertainer.</p>
+            </div>
+
+
+
+        </div>
+    </div>
+
+</body>
+
+</html>
